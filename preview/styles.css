@@ -101,8 +101,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .publication-links a span{font-size:13px;color:var(--muted);grid-column:1}
 .publication-links a b{grid-column:2;grid-row:1/3;align-self:center;color:var(--blue)}
 .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.education-image{height:210px;background:white;overflow:hidden}
-.education-image img{width:100%;height:100%;object-fit:cover}
+.education-image{aspect-ratio:740 / 535;background:white;overflow:hidden}
+.education-image img{width:100%;height:100%;object-fit:contain;object-position:center}
 .education-card .link-row{margin-top:auto}
 .education-card .small{margin-top:9px}
 .small{color:var(--muted);font-size:12px;line-height:1.6}
@@ -177,7 +177,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   .hero-actions{gap:16px}.hero-desc{font-size:14px}
   .section-heading{align-items:flex-start;flex-direction:column;gap:10px}
   .research-grid,.education-grid{grid-template-columns:1fr;gap:13px}
-  .research-image{height:190px}.education-image{height:185px}
+  .research-image{height:190px}
   .card-body{padding:18px}
   .project-detail{grid-template-columns:1fr;gap:13px}
   .project h3{font-size:16px}.project summary{gap:10px}
