@@ -205,15 +205,31 @@ Chuncheon, Kangwon 24341, Republic of Korea</code></pre>
 
 						<!-- Contact -->
 							<article id="contact">
-								<h2 class="major">underconstruction</h2>
-								<p role="status">온라인 문의 양식은 현재 제공되지 않습니다. 문의는 홈페이지에 기재된 이메일을 이용해 주세요.</p>
-								<ul class="icons">
-									<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</article>
+                                <h2 class="major">QC ltd.</h2>
+                                <p>문의 내용을 입력하면 이메일 앱에서 작성된 메일을 열 수 있습니다. 실제 발송은 메일 앱에서 완료해 주세요.</p>
+                                <form id="qc-contact-form" method="post" action="mailto:changhyup@kangwon.ac.kr" enctype="text/plain">
+                                    <div class="fields">
+                                        <div class="field half">
+                                            <label for="qc-name">Name</label>
+                                            <input type="text" name="name" id="qc-name" autocomplete="name" required maxlength="100" />
+                                        </div>
+                                        <div class="field half">
+                                            <label for="qc-email">Email</label>
+                                            <input type="email" name="email" id="qc-email" autocomplete="email" required maxlength="254" />
+                                        </div>
+                                        <div class="field">
+                                            <label for="qc-message">Message</label>
+                                            <textarea name="message" id="qc-message" rows="4" required maxlength="1000"></textarea>
+                                        </div>
+                                    </div>
+                                    <ul class="actions">
+                                        <li><input type="submit" value="Open Email App" class="primary" /></li>
+                                        <li><input type="reset" value="Reset" /></li>
+                                    </ul>
+                                </form>
+                                <p id="qc-contact-status" role="status" aria-live="polite"></p>
+                                <p>메일 앱이 열리지 않으면 <a href="mailto:changhyup@kangwon.ac.kr">changhyup@kangwon.ac.kr</a>로 직접 문의해 주세요.</p>
+                            </article>
 
 						<!-- Elements -->
 							<article id="elements">
@@ -433,6 +449,7 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/contact.js"></script>
 
 	</body>
 </html>
