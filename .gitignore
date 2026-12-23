@@ -1,0 +1,13 @@
+# Local settings, credentials and archives must not be published.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.gpg
+*.tar
+*.tar.gz
+*.zip
+.DS_Store
+Thumbs.db
