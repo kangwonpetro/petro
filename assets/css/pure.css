@@ -205,7 +205,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .language-switch .language-current{background:var(--navy);color:white}
 .language-switch a:hover{background:var(--paper)}
 .language-switch a:focus-visible{outline-offset:1px}
-html[lang="en"] .hero-korean{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.025em}
+.hero-korean[lang="en"]{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.025em}
 html[lang="en"] .research-card h3{min-height:54px}
 html[lang="en"] .section-lead,html[lang="en"] .professor-info,html[lang="en"] .project-main{overflow-wrap:break-word}
 @media (min-width:1001px){.nav{margin-left:auto}.head-inner{gap:18px}}
@@ -226,3 +226,15 @@ html[lang="en"] .section-lead,html[lang="en"] .professor-info,html[lang="en"] .p
   html[lang="en"] .research-card h3{min-height:0}
 }
 @media (max-width:345px){.head-inner{padding:0 12px;gap:6px}.brand small{display:none}.brand strong{font-size:21px}}
+
+
+/* Reserve the longest localized hero copy/label at each viewport width.
+   The alternate text is visual sizing only and is hidden from assistive technology. */
+.hero-summary,.hero-action-label{display:grid;min-width:0}
+.hero-summary>*,.hero-action-label>*{grid-area:1/1;min-width:0}
+.hero-summary [aria-hidden="true"],.hero-action-label [aria-hidden="true"]{visibility:hidden;pointer-events:none;user-select:none}
+.hero-summary .hero-korean,.hero-summary .hero-desc{overflow-wrap:anywhere}
+.hero-action-label{grid-template-columns:minmax(0,1fr)}
+.hero-actions .btn,.hero-actions .hero-link{max-width:100%}
+.hero-actions .hero-link{display:inline-flex;align-items:center;gap:4px}
+.hero-action-label>span{overflow-wrap:anywhere}
