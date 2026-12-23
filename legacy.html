@@ -4,14 +4,15 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="ko">
 	<head>
 		<link rel="shortcut icon" type="image/x-icon" href="icon.png">
                          <title>PURE at KNU</title>
 		<meta charset="utf-8" />
         <meta name="robots" content="noindex, nofollow, noarchive" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/intro-contact.css?v=1" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -36,7 +37,7 @@
 								<li><a href="#intro">Intro</a></li>
 								<li><a href="#research">Research</a></li>
 								<li><a href="#professor">Professor</a></li>
-								<li><a href="#contact">QC ltd.</a></li>
+								<li><a href="https://qc-carbon.com/web/" target="_blank" rel="noopener noreferrer">QC ltd.</a></li>
 								<!-- <li><a href="#elements">Elements</a></li> -->
 							</ul>
 						</nav>
@@ -62,7 +63,38 @@ Department of Energy and Resources Engineering,
 KANGWON NATIONAL UNIVERSITY,
 Chuncheon, Kangwon 24341, Republic of Korea</code></pre>
                                                                                             
-                                                                                          </article>
+                                                                                          
+                                <div class="intro-inquiry">
+                                    <h3 class="major">Inquiry</h3>
+                                    <p>연구실에 문의할 내용을 아래에 작성해 주세요. <span lang="en">For lab inquiries, please use the form below.</span></p>
+                                    <form id="lab-inquiry-form" method="post" action="https://formspree.io/f/moewplaw" data-endpoint="https://formspree.io/f/moewplaw" aria-describedby="lab-inquiry-privacy">
+                                        <input type="hidden" name="subject" value="[PURE] 연구실 홈페이지 문의">
+                                        <div class="fields">
+                                            <div class="field half">
+                                                <label for="lab-name">Name / 이름 *</label>
+                                                <input type="text" name="name" id="lab-name" autocomplete="name" required maxlength="100" />
+                                            </div>
+                                            <div class="field half">
+                                                <label for="lab-email">Email / 이메일 *</label>
+                                                <input type="email" name="email" id="lab-email" autocomplete="email" required maxlength="254" />
+                                            </div>
+                                            <div class="field">
+                                                <label for="lab-message">Message / 문의 내용 *</label>
+                                                <textarea name="message" id="lab-message" rows="5" required maxlength="2000"></textarea>
+                                            </div>
+                                        </div>
+                                        <div class="lab-form-trap" aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+                                        <p id="lab-inquiry-privacy" class="lab-form-notice">작성한 이름, 이메일, 문의 내용은 문의 처리를 위해 Formspree(미국 등에서 처리)를 통해 담당자에게 전달됩니다. 민감정보 및 비공개 자료는 입력하지 마세요. <span lang="en">Your name, email and message are sent to the lab through Formspree, which processes data in the US and other locations. Do not submit sensitive or confidential information.</span> <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Service privacy policy</a></p>
+                                        <div class="lab-form-consent"><input type="checkbox" id="lab-consent" name="consent" value="agreed" required><label for="lab-consent">외부 서비스를 통한 문의 전달에 동의합니다.<br><span lang="en">I agree to this transfer through an external service.</span></label></div>
+                                        <ul class="actions">
+                                            <li><button type="submit" class="primary" disabled>Send message</button></li>
+                                            <li><input type="reset" value="Reset" /></li>
+                                        </ul>
+                                        <p id="lab-inquiry-status" class="form-status" role="status" aria-live="polite">문의 전송 서비스를 불러오는 중입니다.</p>
+                                        <noscript><p>문의폼을 사용하려면 JavaScript를 활성화해 주세요. / Enable JavaScript to use this form.</p></noscript>
+                                    </form>
+                                </div>
+                            </article>
 
 						<!-- research -->
 							<article id="research">
@@ -206,29 +238,7 @@ Chuncheon, Kangwon 24341, Republic of Korea</code></pre>
 						<!-- Contact -->
 							<article id="contact">
                                 <h2 class="major">QC ltd.</h2>
-                                <p>문의 내용을 입력하면 이메일 앱에서 작성된 메일을 열 수 있습니다. 실제 발송은 메일 앱에서 완료해 주세요.</p>
-                                <form id="qc-contact-form" method="post" action="mailto:changhyup@kangwon.ac.kr" enctype="text/plain">
-                                    <div class="fields">
-                                        <div class="field half">
-                                            <label for="qc-name">Name</label>
-                                            <input type="text" name="name" id="qc-name" autocomplete="name" required maxlength="100" />
-                                        </div>
-                                        <div class="field half">
-                                            <label for="qc-email">Email</label>
-                                            <input type="email" name="email" id="qc-email" autocomplete="email" required maxlength="254" />
-                                        </div>
-                                        <div class="field">
-                                            <label for="qc-message">Message</label>
-                                            <textarea name="message" id="qc-message" rows="4" required maxlength="1000"></textarea>
-                                        </div>
-                                    </div>
-                                    <ul class="actions">
-                                        <li><input type="submit" value="Open Email App" class="primary" /></li>
-                                        <li><input type="reset" value="Reset" /></li>
-                                    </ul>
-                                </form>
-                                <p id="qc-contact-status" role="status" aria-live="polite"></p>
-                                <p>메일 앱이 열리지 않으면 <a href="mailto:changhyup@kangwon.ac.kr">changhyup@kangwon.ac.kr</a>로 직접 문의해 주세요.</p>
+                                <p><a href="https://qc-carbon.com/web/" target="_blank" rel="noopener noreferrer" class="button icon solid fa-link">QC ltd. Website</a></p>
                             </article>
 
 						<!-- Elements -->
@@ -449,7 +459,7 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
-			<script src="assets/js/contact.js"></script>
+			<script src="assets/js/intro-contact.js?v=1"></script>
 
 	</body>
 </html>

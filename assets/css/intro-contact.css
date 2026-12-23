@@ -1,0 +1,11 @@
+/* Inquiry form follows the original Dimension theme. */
+.intro-inquiry{margin-top:2rem}
+.intro-inquiry>p{margin-bottom:1.5rem}
+.intro-inquiry .lab-form-trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.intro-inquiry .lab-form-notice{font-size:.85rem;line-height:1.65;margin-bottom:1rem;overflow-wrap:anywhere}
+.intro-inquiry .lab-form-consent{margin-bottom:1.5rem}
+.intro-inquiry .lab-form-consent label{font-size:.85rem;letter-spacing:0;text-transform:none;line-height:1.6}
+.intro-inquiry .form-status{font-size:.9rem;line-height:1.6;margin:0;overflow-wrap:anywhere}
+.intro-inquiry .form-status:empty{display:none}
+.intro-inquiry .form-status.error{color:#ffc5bc}
+.intro-inquiry .form-status.success{color:#c7efd5}

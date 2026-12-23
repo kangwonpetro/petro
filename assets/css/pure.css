@@ -208,8 +208,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .hero-korean[lang="en"]{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.025em}
 html[lang="en"] .research-card h3{min-height:54px}
 html[lang="en"] .section-lead,html[lang="en"] .professor-info,html[lang="en"] .project-main{overflow-wrap:break-word}
-@media (min-width:1001px){.nav{margin-left:auto}.head-inner{gap:18px}}
-@media (max-width:1000px){
+@media (min-width:1131px){.nav{margin-left:auto}.head-inner{gap:18px}}
+@media (max-width:1130px){
   html{scroll-padding-top:77px}
   .head-inner{height:67px;padding:0 22px;gap:12px}
   .nav-toggle{display:flex;align-items:center;gap:7px;padding:9px 11px;border:1px solid var(--line);background:white;color:var(--navy);font-size:13px;font-weight:700;margin-left:auto}
