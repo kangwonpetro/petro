@@ -198,3 +198,31 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .preview-note[hidden]{display:none}
 
 .anchor-alias{display:block;height:0;overflow:hidden}
+
+/* Language access is available on desktop and independently of the mobile menu. */
+.language-switch{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);background:#fff;font:700 11px/1 Arial,sans-serif;flex:0 0 auto;border-radius:2px}
+.language-switch a,.language-switch span{display:grid;place-items:center;padding:8px 10px;min-width:32px;color:var(--blue);white-space:nowrap}
+.language-switch .language-current{background:var(--navy);color:white}
+.language-switch a:hover{background:var(--paper)}
+.language-switch a:focus-visible{outline-offset:1px}
+html[lang="en"] .hero-korean{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.025em}
+html[lang="en"] .research-card h3{min-height:54px}
+html[lang="en"] .section-lead,html[lang="en"] .professor-info,html[lang="en"] .project-main{overflow-wrap:break-word}
+@media (min-width:1001px){.nav{margin-left:auto}.head-inner{gap:18px}}
+@media (max-width:1000px){
+  html{scroll-padding-top:77px}
+  .head-inner{height:67px;padding:0 22px;gap:12px}
+  .nav-toggle{display:flex;align-items:center;gap:7px;padding:9px 11px;border:1px solid var(--line);background:white;color:var(--navy);font-size:13px;font-weight:700;margin-left:auto}
+  .nav{position:absolute;top:67px;left:0;right:0;background:#fff;display:none;padding:10px 22px 19px;box-shadow:0 10px 15px #142d4612;flex-direction:column;align-items:stretch;gap:0}
+  .nav.is-open{display:flex}.nav a{border-bottom:1px solid var(--line);font-size:14px;padding:11px 0}.nav .nav-qc{border-left:0;padding-left:0}
+}
+@media (max-width:560px){
+  .head-inner{padding:0 16px;gap:8px}
+  .brand{gap:7px;min-width:0}.brand small{font-size:8px;letter-spacing:.04em}
+  .nav-toggle{min-width:36px;padding:8px;justify-content:center}
+  .nav-toggle span:last-child{display:none}
+  .language-switch{gap:0;padding:2px}
+  .language-switch a,.language-switch span{padding:8px 6px;min-width:30px}
+  html[lang="en"] .research-card h3{min-height:0}
+}
+@media (max-width:345px){.head-inner{padding:0 12px;gap:6px}.brand small{display:none}.brand strong{font-size:21px}}
